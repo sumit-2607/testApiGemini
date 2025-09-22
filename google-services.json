@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "93703011772",
+    "project_id": "testapigemini-8e5f5",
+    "storage_bucket": "testapigemini-8e5f5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:93703011772:android:72c9b387f4645b9adc3fb9",
+        "android_client_info": {
+          "package_name": "com.travgo.testapigemini"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFxWab4mec1S1Jf_5Wr8-lwI0QIFEpixY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
